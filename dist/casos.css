@@ -1,0 +1,27 @@
+.casebook{max-width:58rem;margin:auto;padding:clamp(1rem,4vw,3.5rem);line-height:1.65;color:#193b3c;font-family:system-ui,sans-serif}
+.casebook .case-intro{max-width:47rem;padding-bottom:1.3rem}
+.casebook h1,.casebook h2{font-family:Georgia,serif;font-weight:normal;line-height:1.13;letter-spacing:-.025em}
+.casebook h1{font-size:clamp(2.7rem,6vw,4.7rem);margin:.35em 0}
+.casebook h2{font-size:clamp(2rem,4vw,2.7rem);margin:.22em 0 .45em}
+.casebook p{max-width:46rem}
+.casebook .case-intro p{font-size:1.18rem}
+.casebook .case-index{display:flex;gap:.4rem 1rem;flex-wrap:wrap;padding:1rem 0;border-block:1px solid #a9c6c1}
+.casebook a{color:#0f625c;text-underline-offset:.18em}
+.casebook a:focus-visible{outline:3px solid #b66327;outline-offset:3px}
+.casebook .case-key,.casebook .case-source{padding:1.3rem;background:#edf5f1}
+.casebook article{border-top:1px solid #bdd1cc;padding:1.45rem 0 1.2rem;scroll-margin-top:5rem}
+.casebook .case-region{color:#46665f;margin-bottom:.5rem;font-size:.92rem}
+.casebook figure{margin:1.25rem 0;background:white;padding:clamp(.35rem,2vw,1.3rem);border:1px solid #c9d8d4}
+.casebook figure img{width:100%;max-width:100%;height:auto;display:block}
+.casebook figcaption{line-height:1.45;font-size:.9rem;color:#3d5551;margin-top:.65rem}
+.case-lab{background:#f1f6f3;padding:clamp(.9rem,3vw,2rem);margin-bottom:2rem;scroll-margin-top:5rem}
+.case-lab h3{font:normal clamp(1.6rem,3.2vw,2.4rem)/1.15 Georgia,serif;margin:.3rem 0}
+.case-controls{display:flex;flex-wrap:wrap;gap:.85rem}.case-controls label{display:grid;font-weight:600}
+.case-controls select{font:inherit;padding:.4rem;color:inherit;background:white;border:1px solid #54726c}
+.casebook .case-scope{max-width:29rem}
+.case-layers{position:relative;isolation:isolate;background:repeating-linear-gradient(45deg,#c6d5d0 0 2px,#566f67 2px 4px)}
+.casebook .case-layers img{width:100%;height:auto;image-rendering:pixelated}
+#case-optical{position:absolute;inset:0;opacity:0}#case-mix{display:block;max-width:28rem;width:100%;min-height:2.6rem;accent-color:#165d54}
+#case-scale{display:block;width:9rem;height:.6rem;margin:.3em 0;background:linear-gradient(to right,#000,#fff);border:1px solid #777}
+#case-scale.difference{background:linear-gradient(to right,#285b96,#f5f5f0,#a33d11)}
+.case-lab summary{cursor:pointer;text-decoration:underline}.case-lab details p{padding:0 .8rem}
